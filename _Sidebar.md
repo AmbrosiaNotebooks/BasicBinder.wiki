@@ -1,0 +1,4 @@
+- [Home](Home.md)
+- Resources
+ - [Ambrosia Reference](resources/Reference.md)
+ - [The Ambrosia Cookbook](resources/Cookbook.md)
