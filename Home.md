@@ -10,7 +10,7 @@ that demonstrate typical usage.
 
 # Ambrosia Resources
   * The [[Ambrosia Reference]].
-  * A [[Materials|Materials Sampler]].
+  * A [[Materials Sampler]].
   * The [[Ambrosia Tutorial]].
   * The [[Ambrosia Cookbook]].
   * The [[Cheat Sheet]] repository.
