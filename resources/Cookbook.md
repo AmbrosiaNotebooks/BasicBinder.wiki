@@ -2,7 +2,8 @@
 
 Here we present a number of models.
 
-1. [`Princess.py`](sips/Princess.py)
+# A Simple Model
+[`Princess.py`](sips/Princess.py)  
 In one class we started with a snowman, but she turned out to be a princess.
 This model demonstrates the relationship between the different kinds of transformations (`scale`, `translate`, and `rotate`).  Note that the order of the
 transformations is imporant; swapping adjacent transformations typically changes
