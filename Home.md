@@ -9,10 +9,10 @@ the features of Ambrosia.  Most documentation is supported with examples
 that demonstrate typical usage.
 
 # Ambrosia Resources
-  * The [Ambrosia Reference](resources/Reference).
-  * A [Materials Sampler](resources/Sampler).
-  * The [Ambrosia Tutorial](resources/Tutorial).
-  * The [Ambrosia Cookbook](resources/Cookbook).
-  * The [Cheat Sheet Repository](resources/CheatSheets).
+  * The [Ambrosia Reference](Reference.md).
+  * A [Materials Sampler](Sampler.md).
+  * The [Ambrosia Tutorial](Tutorial.md).
+  * The [Ambrosia Cookbook](Cookbook.md).
+  * The [Cheat Sheet Repository](CheatSheets.md).
 
 
