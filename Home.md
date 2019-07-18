@@ -12,7 +12,7 @@ that demonstrate typical usage.
   * The [Ambrosia Reference](Reference.md).
   * A [Materials Sampler](Sampler.md).
   * The [Ambrosia Tutorial](Tutorial.md).
-  * The [Ambrosia Cookbook](Cookbook.md).
+  * The [Ambrosia Cookbook](Cookbook).
   * The [Cheat Sheet Repository](CheatSheets.md).
 
 
