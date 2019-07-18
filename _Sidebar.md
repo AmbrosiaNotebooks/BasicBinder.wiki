@@ -1,4 +1,6 @@
 - [Home](Home.md)
 - Resources
- - [Ambrosia Reference](resources/Reference.md)
- - [The Ambrosia Cookbook](resources/Cookbook.md)
+  - [Ambrosia Reference](resources/Reference.md)
+  - [The Ambrosia Cookbook](resources/Cookbook.md)
+- [Frequently Asked Questions](resources/FAQ.md)
+- [License](License.md)
