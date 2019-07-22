@@ -11,3 +11,13 @@ typically changes the effect.  Note, also, that the author has taken ownership o
 with a copyright statement.
 
 [ [[/images/princess.png|princess.png]] ](images/princess.png)
+
+
+[`Snowman.py`](sips/Princess.py)
+This was the culmination of our first experiment with modeling during the first week of class.
+
+Things to note:
+* The model includes a comment with author's name.
+* There is only one snowman head, but the carrot can be colored differently as you add multiple heads (see code).
+
+[ [[/images/snowman.png|snowman.png]] ](images/snowman.png)
