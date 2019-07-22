@@ -10,7 +10,7 @@ This model demonstrates the relationship between the different kinds of transfor
 typically changes the effect.  Note, also, that the author has taken ownership of the model
 with a copyright statement.
 
-[ [[/images/princess.png|princess.png]] ](images/princess.png)
+[ [[/images/princess.png|princess.png]] ](images/princess.png) 
 
 
 [`Snowman.py`](sips/Princess.py)  
@@ -21,3 +21,9 @@ Things to note:
 * There is only one snowman head, but the carrot can be colored differently as you add multiple heads (see code).
 
 [ [[/images/snowman.png|snowman.png]] ](images/snowman.png)
+
+
+[`TinkerToy14.py`](sips/TinkerToy14.py) 
+This is our friend Mort. He's suffered some serious injury over the years. Here, for example, he has no head:
+
+[ [[/images/tinkertoy14.png|tinkertoy14.png]] ](images/tinkertoy14.png)
