@@ -23,7 +23,8 @@ Things to note:
 [ [[/images/snowman.png|snowman.png]] ](images/snowman.png)
 
 
-[`TinkerToy14.py`](sips/TinkerToy14.py) 
+[`TinkerToy14.py`](sips/TinkerToy14.py)  
 This is our friend Mort. He's suffered some serious injury over the years. Here, for example, he has no head:
 
 [ [[/images/tinkertoy14.png|tinkertoy14.png]] ](images/tinkertoy14.png)
+
