@@ -13,7 +13,7 @@ with a copyright statement.
 [ [[/images/princess.png|princess.png]] ](images/princess.png)
 
 
-[`Snowman.py`](sips/Princess.py)
+[`Snowman.py`](sips/Princess.py)  
 This was the culmination of our first experiment with modeling during the first week of class.
 
 Things to note:
