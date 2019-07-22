@@ -52,7 +52,7 @@ We constructed a Mesh-based cube from individual faces.
 [ [[/images/cube1.png|cube1.png]] ](images/cube1.png)  
 
 
-[`Cube2.py`](sips/Cube2.py)
+[`Cube2.py`](sips/Cube2.py) 
 This generates the same model as above, but the cube is extruded by providing the front face and a transformation that takes us to the back face.
 * **Add the cube picture later after running the model**.  
 
@@ -68,3 +68,27 @@ This is a swept redwood planter, with 7 sides. Notice the bottom has a 7-sided d
 
 [ [[/images/planter1.png|planter1.png]] ](images/planter1.png)  
 
+The second model is the same as first, but the number of steps is 30, and not 7, and the profile makes contact with the y axis. This object is solid. We could, if we wanted, extrude a 7 sided drill bit and drill a 7-sided hole in the bottom for drainage.  
+
+[ [[/images/planter2.png|planter2.png]] ](images/planter2.png)  
+
+Below, we see the cross sections of the planter-with-hole (top) and the planter without hole (bottom).
+
+[ [[/images/plantercross.png|plantercross.png]] ](images/plantercross.png)  
+
+
+[`StarBracelet.py`](sips/StarBracelet.py)  
+Here, we construct a swept bracelet with a star as its cross-section. To form the star easily, we construct a decagon, and then scale in every other point. This profile is then offset from the origin, and swept. I've used a cube, rotated as a wedge, colored blue, to act as snips to reveal the profile.
+
+[ [[/images/starbracelet.png|starbracelet.png]] ](images/starbracelet.png)  
+
+
+[`Cube4.py`](sips/Cube4.py)  
+We re-visit the well worn task of constructing a cube. This time
+we construct it using polygon profile for a Prism. The polygon assures one point of the profile is on the +x axis. The diameter is 100, so we scale it up by the square root of 2 to get edges of length 100. Prisms always have depth 100, are oriented along the z-axis, and contain the origin.
+
+[ [[/images/starbracelet.png|starbracelet.png]] ](images/starbracelet.png)  
+
+Below is an image of a star prism.
+
+[ [[/images/starbracelet.png|starprism.png]] ](images/starprism.png)  
