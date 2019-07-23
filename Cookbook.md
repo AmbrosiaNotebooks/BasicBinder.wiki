@@ -97,3 +97,63 @@ Below is an image of a star prism made using the same method.
 Here's a perfectly smooth flower pot, with no drain hole. It is the result of constructing a Spindle whose profile is similar to those above.
 
 [ [[/images/planter4.png|planter4.png]] ](images/planter4.png)  
+
+
+[`StarBangle.py`](sips/StarBangle.py)  
+Finally, the star bracelet, realized as a profile to a Spindle.
+
+[ [[/images/starbangle.png|starbangle.png]] ](images/starbangle.png)  
+
+
+Material Design
+---
+[`Materials.py`](sips/Materials.py)  
+An example developing a "tribe" of different spherical objects in different materials. This example demonstrates the use of the "for loop", which takes a "range" of values. The general format for range is range(start, stop, step), where start is the first value considered, the loop stops as soon as the value is greater or equal to stop, and each value is step more than the previous value.  
+
+The for loop, here, ranges across a variety of angles that determine the rotation of the sphere around the scene's center. In the attached code you we model different hues of solid pastel material, but you can use the loop to determine different levels of transparency, etc.
+
+[ [[/images/materials.png|materials.png]] ](images/materials.png)  
+
+
+[`GlassCone.py`](sips/GlassCone.py)  
+A model for David, during office hours. Here, we developed a green glass cone. It's been raised a littlebit to expose a blue sphere behind, to give a hint of refraction.
+
+[ [[/images/glasscone.png|glasscone.png]] ](images/glasscone.png)  
+
+
+[`Urn.py`](sips/Urn.py)  
+Our first model of a Bezier-based spindle: an urn.
+
+[ [[/images/urn.png|urn.png]] ](images/urn.png)  
+
+
+[`Loaf.py`](sips/Loaf.py)  
+Our first model of a Bezier-based prism: a bread loaf.
+
+[ [[/images/loaf.png|loaf.png]] ](images/loaf.png)  
+
+
+Glass Materials and Bezier Curves
+---
+[`StainedGlass.py`](sips/StainedGlass.py)  
+A model we developed in class. This is a stained glass window of a blue sky with a sun in the upper right. The class version used a spot light; here we opt for careful placement of standard bulbs.
+
+[ [[/images/stainedglass.png|stainedglass.png]] ](images/stainedglass.png)  
+
+
+Programmed Replication
+---
+[`Sprinkle.py`](sips/Sprinkle.py)  
+We saw how to "sprinkle" n copies of an object in a plane. If n is zero, nothing need be done. Otherwise, the definition simply takes an object (ideally designed at the origin) and randomly translates it in the x and z directions. It then simply sprinkles n-1 other objects. With only a few changes each object could be placed using a different (perhaps random) material, or rotated randomly.
+
+[ [[/images/sprinkle.png|sprinkle.png]] ](images/sprinkle.png)  
+
+If you're following the lead of Blakeleigh Chaney and placing playing cards on the table, it's ok if they overlap, but they should appear to be on top of one another. This can be done by giving each card a slightly different elevation, based, say, on it's card number.  
+
+
+[`Gumball.py`](sips/Gumball.py)  
+Here, we construct the contents of a gumball machine. We're not too worried about whether the gumballs overlap. Each ball is constructed at the origin, with its own material, pushed randomly to the right, rotated around the z axis above or below the plane on the right, and then finally rotated, using a y-rotation to some longitude between 0 and 360.
+
+[ [[/images/gumball.png|gumball.png]] ](images/gumball.png)  
+
+
