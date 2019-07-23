@@ -52,7 +52,7 @@ We constructed a Mesh-based cube from individual faces.
 [ [[/images/cube1.png|cube1.png]] ](images/cube1.png)  
 
 
-[`Cube2.py`](sips/Cube2.py) 
+[`Cube2.py`](sips/Cube2.py)  
 This generates the same model as above, but the cube is extruded by providing the front face and a transformation that takes us to the back face.
 * **Add the cube picture later after running the model**.  
 
@@ -201,6 +201,7 @@ A small animation, 30 frames, that simulates a bouncing ball. The model has seve
 
 Miscellany
 ---
+
 
 
 
