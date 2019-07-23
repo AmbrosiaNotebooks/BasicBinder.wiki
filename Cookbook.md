@@ -54,7 +54,6 @@ We constructed a Mesh-based cube from individual faces.
 
 [`Cube2.py`](sips/Cube2.py)  
 This generates the same model as above, but the cube is extruded by providing the front face and a transformation that takes us to the back face.
-* **Add the cube picture later after running the model**.  
 
 
 [`Cube3.py`](sips/Cube3.py)  
@@ -116,7 +115,7 @@ The for loop, here, ranges across a variety of angles that determine the rotatio
 
 
 [`GlassCone.py`](sips/GlassCone.py)  
-A model for David, during office hours. Here, we developed a green glass cone. It's been raised a littlebit to expose a blue sphere behind, to give a hint of refraction.
+Here, we developed a green glass cone. It's been raised a littlebit to expose a blue sphere behind, to give a hint of refraction.
 
 [ [[/images/glasscone.png|glasscone.png]] ](images/glasscone.png)  
 
@@ -214,7 +213,7 @@ The Result:
 
 
 [`Sculpt.py`](sips/Sculpt.py)  
-We use a the loft function to cast a mesh over a series of cross sections, after a sculpture by Helaman Fergeson.
+We use the loft function to cast a mesh over a series of cross sections, after a sculpture by Helaman Fergeson.
 
 [ [[/images/sculpt.png|sculpt.png]] ](images/sculpt.png)  
 
@@ -227,7 +226,7 @@ scene.add(d,whitePlaster)
 
 
 [`Collide.py`](sips/Collide.py)  
-For Marc, a model that keeps track of the positions of objects to avoid overlap. Each object carries its own position as an attribute. You set attributes with .set(name,value), and get them with .get(name). The result returned is the value last set.
+A model that keeps track of the positions of objects to avoid overlap. Each object carries its own position as an attribute. You set attributes with .set(name,value), and get them with .get(name). The result returned is the value last set.
 
 We'd like to place a number of spheres within a radius of the origin, at y=0. When we construct a sphere and place it randomly, we first check to see if some existing sphere is already within one diameter of the desired location; if so: try again.
 
@@ -235,12 +234,12 @@ We'd like to place a number of spheres within a radius of the origin, at y=0. Wh
 
 
 [`Tree.py`](sips/Tree.py)  
-For Dayoung, a model that simulates a tree. This one appears to be an apple tree, but others are possible by changing the angles that branches make with the trunk.
+A model that simulates a tree. This one appears to be an apple tree, but others are possible by changing the angles that branches make with the trunk.
 
 [ [[/images/tree.png|tree.png]] ](images/tree.png)  
 
 
 [`MappedCube.py`](sips/MappedCube.py)  
-For Ilana, a uv-mapped cube. When you call mappedCube you specify the number of repeats of a surface image along the x, y, and z dimensions, independently. They may be fractional values.
+A uv-mapped cube. When you call mappedCube you specify the number of repeats of a surface image along the x, y, and z dimensions, independently. They may be fractional values.
 
 [ [[/images/mappedcube.png|mappedcube.png]] ](images/mappedcube.png)  
