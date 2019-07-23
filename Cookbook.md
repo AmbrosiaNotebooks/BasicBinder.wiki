@@ -201,8 +201,41 @@ A small animation, 30 frames, that simulates a bouncing ball. The model has seve
 
 Miscellany
 ---
-[`BallDrop2.py`](sips/BallDrop2.py)  
-We use a HeightField to construct a mesh that we place on the surface of the coin. See Lecture 17 for details on HeightField use.
+[`LincolnCoin.py`](sips/LincolnCoin.py)  
+We use a HeightField to construct a mesh that we place on the surface of the coin. See Lecture 17 for details on HeightField use.  
+
+Source Image:
+[ [[/images/lincoln.png|lincoln.png]] ](images/lincoln.png)  
+
+The Result:
+[ [[/images/lincoln.png|lincoln.png]] ](images/lincoln.png)  
+
+
+[`Sculpt.py`](sips/Sculpt.py)  
+We use a the loft function to cast a mesh over a series of cross sections, after a sculpture by Helaman Fergeson.
+
+[ [[/images/sculpt.png|sculpt.png]] ](images/sculpt.png)  
+
+We also discussed polyhedra. Ambrosia includes Hexahedron (same as Cube), Tetrahedron, Octahedron, Dodecahedron, Icosahedron. Typically, we use something like this:  
+
+```python
+d = Dodecahedron()
+scene.add(d,whitePlaster)
+```
+
+
+[`Collide.py`](sips/Collide.py)  
+For Marc, a model that keeps track of the positions of objects to avoid overlap. Each object carries its own position as an attribute. You set attributes with .set(name,value), and get them with .get(name). The result returned is the value last set.
+
+We'd like to place a number of spheres within a radius of the origin, at y=0. When we construct a sphere and place it randomly, we first check to see if some existing sphere is already within one diameter of the desired location; if so: try again.
+
+[ [[/images/collide.png|collide.png]] ](images/collide.png)  
+
+
+[`Tree.py`](sips/Tree.py)  
+For Dayoung, a model that simulates a tree. This one appears to be an apple tree, but others are possible by changing the angles that branches make with the trunk.
+
+[ [[/images/Tree.png|Tree.png]] ](images/Tree.png)  
 
 
 
