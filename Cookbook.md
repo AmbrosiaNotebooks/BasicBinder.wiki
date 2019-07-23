@@ -157,3 +157,51 @@ Here, we construct the contents of a gumball machine. We're not too worried abou
 [ [[/images/gumball.png|gumball.png]] ](images/gumball.png)  
 
 
+[`Stairway.py`](sips/Stairway.py)  
+Here, use of a general placement function. We construct a spiral staircase by adding multiple steps. The first step is placed to the right of the origin; remaining steps are placed relative to the last one. Essentially, the transformation needed for the second step is simply the transformation for the first, followed by a lift and a y-rotation.
+
+[ [[/images/stairway.png|stairway.png]] ](images/stairway.png)  
+
+
+Blend and Morph
+---
+[`Morph1.py`](sips/Morph1.py)  
+This was our first graphical experiment with using morph to generate different positions, p. It generated the image of 10 balls, all in a row:
+
+[ [[/images/morph1.png|morph1.png]] ](images/morph1.png)  
+
+
+[`Morph2.py`](sips/Morph2.py)  
+Placing balls according to a more complex quadratic morph. Here, each component of the morph specifies not only position, but color and transparency. The ball moves from the left to the right, heading upward:
+
+[ [[/images/morph2.png|morph2.png]] ](images/morph2.png)  
+
+
+[`Morph3.py`](sips/Morph3.py)  
+Here, we don't directly specify the y coordinate, but we specify an angle (in radians) that we use to compute a sine wave.
+
+[ [[/images/morph3.png|morph3.png]] ](images/morph3.png)  
+
+
+Animation
+---
+**Be aware: you need to create a folder, called animations, to run these examples.**  
+
+[`BallDrop.py`](sips/BallDrop.py)  
+Making a 5-frame movie from five stills. Ball drops from 100 to 0.  
+
+[Ball drop, the movie.](./animations/BallDrop.mp4)  
+
+
+[`BallDrop2.py`](sips/BallDrop2.py)  
+A small animation, 30 frames, that simulates a bouncing ball. The model has several features: (1) it uses a placement function that sets the absolute transformation associated with the ball reference and (2) it uses the .film method of the camera that uses the placement function, parameterized by morphed parameters to adjust the model between frames.    
+
+[A bouncing ball.](./animations/BallDrop2.mp4)  
+
+
+Miscellany
+---
+
+
+
+
