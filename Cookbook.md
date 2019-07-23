@@ -84,11 +84,16 @@ Here, we construct a swept bracelet with a star as its cross-section. To form th
 
 
 [`Cube4.py`](sips/Cube4.py)  
-We re-visit the well worn task of constructing a cube. This time
-we construct it using polygon profile for a Prism. The polygon assures one point of the profile is on the +x axis. The diameter is 100, so we scale it up by the square root of 2 to get edges of length 100. Prisms always have depth 100, are oriented along the z-axis, and contain the origin.
+We re-visit the well worn task of constructing a cube. This time we construct it using polygon profile for a Prism. The polygon assures one point of the profile is on the +x axis. The diameter is 100, so we scale it up by the square root of 2 to get edges of length 100. Prisms always have depth 100, are oriented along the z-axis, and contain the origin.
 
-[ [[/images/starbracelet.png|starbracelet.png]] ](images/starbracelet.png)  
+[ [[/images/cube4.png|cube4.png]] ](images/cube4.png)  
 
-Below is an image of a star prism.
+Below is an image of a star prism made using the same method.
 
-[ [[/images/starbracelet.png|starprism.png]] ](images/starprism.png)  
+[ [[/images/starprism.png|starprism.png]] ](images/starprism.png)  
+
+
+[`Planter4.py`](sips/Planter4.py)  
+Here's a perfectly smooth flower pot, with no drain hole. It is the result of constructing a Spindle whose profile is similar to those above.
+
+[ [[/images/planter4.png|planter4.png]] ](images/planter4.png)  
