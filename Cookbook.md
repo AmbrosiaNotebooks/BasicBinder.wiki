@@ -205,10 +205,12 @@ Miscellany
 We use a HeightField to construct a mesh that we place on the surface of the coin. See Lecture 17 for details on HeightField use.  
 
 Source Image:
+
 [ [[/images/lincoln.png|lincoln.png]] ](images/lincoln.png)  
 
 The Result:
-[ [[/images/lincoln.png|lincoln.png]] ](images/lincoln.png)  
+
+[ [[/images/lincolncoin14.png|lincolncoin14.png]] ](images/lincolncoin14.png)  
 
 
 [`Sculpt.py`](sips/Sculpt.py)  
@@ -235,7 +237,10 @@ We'd like to place a number of spheres within a radius of the origin, at y=0. Wh
 [`Tree.py`](sips/Tree.py)  
 For Dayoung, a model that simulates a tree. This one appears to be an apple tree, but others are possible by changing the angles that branches make with the trunk.
 
-[ [[/images/Tree.png|Tree.png]] ](images/Tree.png)  
+[ [[/images/tree.png|tree.png]] ](images/tree.png)  
 
 
+[`MappedCube.py`](sips/MappedCube.py)  
+For Ilana, a uv-mapped cube. When you call mappedCube you specify the number of repeats of a surface image along the x, y, and z dimensions, independently. They may be fractional values.
 
+[ [[/images/mappedcube.png|mappedcube.png]] ](images/mappedcube.png)  
