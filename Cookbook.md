@@ -201,8 +201,8 @@ A small animation, 30 frames, that simulates a bouncing ball. The model has seve
 
 Miscellany
 ---
-
-
+[`BallDrop2.py`](sips/BallDrop2.py)  
+We use a HeightField to construct a mesh that we place on the surface of the coin. See Lecture 17 for details on HeightField use.
 
 
 
