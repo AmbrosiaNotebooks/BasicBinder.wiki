@@ -171,6 +171,8 @@ It is common to want to uv-map cubes in a consistent manner with wallpaper, bric
 
 The image, here, is a wall with width 80 (uv-span of 8), height 20 (uv-span of 2), and depth 10 (uv-span of 1). Note that it is best to start with a square image for surface mapping and that relative dimensions are the same physically and in uv-space.
 
+A cow-barrier:
+[ [[/images/cowwall.png|cowwall.png]] ](images/cowwall.png)  
 
 
 
