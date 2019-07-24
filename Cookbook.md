@@ -109,6 +109,70 @@ Reflective blue chalk, with specularity varying from 0 (left) to 1 (right).
 [ [[/images/chalk-specularity.png|chalk-specularity.png]] ](images/chalk-specularity.png)  
 
 
+UVMapping
+---
+[`wallofcows16.py`](sips/wallofcows16.py)  
+An example of mapping an image onto a single polygon.  
+
+Source Image:  
+[ [[/images/purplecow.png|purplecow.png]] ](images/purplecow.png)  
+
+Resulting Image (A wall of six cows):  
+[ [[/images/wallofcows.png|wallofcows.png]] ](images/wallofcows.png)  
+
+
+[`cowPosterboard.py`](sips/cowPosterboard.py)  
+Here, a single image, mapped across three sections of a poster.
+
+A purple cow science fair poster.
+[ [[/images/cowposterboard.png|cowposterboard.png]] ](images/cowposterboard.png)  
+
+
+Lights and Spotlights
+---
+[`cowLights.py`](sips/cowLights.py)  
+A cow with two lights.
+
+A cow and two lights: yellow on left, purple on right.
+[ [[/images/cowlights.png|cowlights.png]] ](images/cowLights.png)  
+
+
+[`cowSpots.py`](sips/cowSpots.py)  
+Soft and hard spots on a cow.
+
+A cow and two spotlights: soft yellow on left, hard purple on right.
+[ [[/images/cowspots.png|cowspots.png]] ](images/cowspots.png)  
+
+
+Groups of Non-overlapping Objects
+---
+[`pencils.py`](sips/pencils.py)  
+Adding pencils of various diameters into a 30x100x100 pencil case.
+
+Variable sized pencils (rods) placed in a constrained area.
+[ [[/images/pencilcase.png|pencilcase.png]] ](images/pencilcase.png)  
+
+
+Semicircular Backdrop
+---
+[`pano.py`](sips/pano.py)  
+Here, we took a panoramic image from an iPhone and mapped it onto a semicircular backdrop. The photo used for the backdrop is to the right. We constructed a movie that allows the camera to spin around, slightly offset from the origin, to view it's environment. The result is the movie found [here](./animations/ClassMovie.mp4) 
+
+[Katie Leinbach](https://csdoc.cs.williams.edu/ambrosia/index.php/Katie_Leinbach) has successfully used this to place uv-mapped labels on champagne bottles: simply change the Z coordinates of the screen to be negative and the screen becomes a label that bows out.
+
+Panorama of the class:
+[ [[/images/class.png|class.png]] ](images/class.png)  
+
+
+Building UV-mapped Cubes
+---
+[`bricks.py`](sips/bricks.py)  
+It is common to want to uv-map cubes in a consistent manner with wallpaper, brick patterns, etc. This model defines a new function, bricks, that constructs a rectangular parallelepiped (a stretched cube) about the origin. We give the physical dimensions of the cube. In addition, we give the span of UV coordinates across the width, height, and depth of the cube. The process is simply one of constructing a Mesh with carefully constructed uv-mapping.
+
+The image, here, is a wall with width 80 (uv-span of 8), height 20 (uv-span of 2), and depth 10 (uv-span of 1). Note that it is best to start with a square image for surface mapping and that relative dimensions are the same physically and in uv-space.
+
+
+
 
 
 
