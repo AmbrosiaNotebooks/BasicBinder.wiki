@@ -86,25 +86,25 @@ Blue chalk, with diffuse varying from 0.05 (left) to 1 (right).
 
 
 [`chalk-reflection.py`](sips/chalk-reflection.py)  
-Blue chalk, with reflection varying from 0 (left) to 1 (right).
+Blue chalk, with reflection varying from 0 (left) to 1 (right).  
 
 [ [[/images/chalk-reflection.png|chalk-reflection.png]] ](images/chalk-reflection.png)  
 
 
 [`chalk-transparency.py`](sips/chalk-transparency.py)  
-Blue chalk, with transparency varying from 0 (left) to 1 (right).
+Blue chalk, with transparency varying from 0 (left) to 1 (right).  
 
 [ [[/images/chalk-transparency.png|chalk-transparency.png]] ](images/chalk-transparency.png)  
 
 
 [`balls-refraction.py`](sips/balls-refraction.py)  
-Transparent (level 0.5) blue spheres, with refraction varying from 1 (left) to 2.5 (right).
+Transparent (level 0.5) blue spheres, with refraction varying from 1 (left) to 2.5 (right).  
 
 [ [[/images/balls-refraction.png|balls-refraction.png]] ](images/balls-refraction.png)  
 
 
 [`chalk-specularity.py`](sips/chalk-specularity.py)  
-Reflective blue chalk, with specularity varying from 0 (left) to 1 (right).
+Reflective blue chalk, with specularity varying from 0 (left) to 1 (right).  
 
 [ [[/images/chalk-specularity.png|chalk-specularity.png]] ](images/chalk-specularity.png)  
 
@@ -117,14 +117,14 @@ An example of mapping an image onto a single polygon.
 Source Image:  
 [ [[/images/purplecow.png|purplecow.png]] ](images/purplecow.png)  
 
-Resulting Image (A wall of six cows):  
+Resulting Image (A wall of six cows):    
 [ [[/images/wallofcows.png|wallofcows.png]] ](images/wallofcows.png)  
 
 
 [`cowPosterboard.py`](sips/cowPosterboard.py)  
 Here, a single image, mapped across three sections of a poster.
 
-A purple cow science fair poster.
+A purple cow science fair poster.  
 [ [[/images/cowposterboard.png|cowposterboard.png]] ](images/cowposterboard.png)  
 
 
@@ -133,14 +133,14 @@ Lights and Spotlights
 [`cowLights.py`](sips/cowLights.py)  
 A cow with two lights.
 
-A cow and two lights: yellow on left, purple on right.
+A cow and two lights: yellow on left, purple on right.  
 [ [[/images/cowlights.png|cowlights.png]] ](images/cowLights.png)  
 
 
 [`cowSpots.py`](sips/cowSpots.py)  
 Soft and hard spots on a cow.
 
-A cow and two spotlights: soft yellow on left, hard purple on right.
+A cow and two spotlights: soft yellow on left, hard purple on right.  
 [ [[/images/cowspots.png|cowspots.png]] ](images/cowspots.png)  
 
 
@@ -149,7 +149,7 @@ Groups of Non-overlapping Objects
 [`pencils.py`](sips/pencils.py)  
 Adding pencils of various diameters into a 30x100x100 pencil case.
 
-Variable sized pencils (rods) placed in a constrained area.
+Variable sized pencils (rods) placed in a constrained area.  
 [ [[/images/pencilcase.png|pencilcase.png]] ](images/pencilcase.png)  
 
 
@@ -160,7 +160,7 @@ Here, we took a panoramic image from an iPhone and mapped it onto a semicircular
 
 [Katie Leinbach](https://csdoc.cs.williams.edu/ambrosia/index.php/Katie_Leinbach) has successfully used this to place uv-mapped labels on champagne bottles: simply change the Z coordinates of the screen to be negative and the screen becomes a label that bows out.
 
-Panorama of the class:
+Panorama of the class:  
 [ [[/images/class.png|class.png]] ](images/class.png)  
 
 
@@ -171,13 +171,56 @@ It is common to want to uv-map cubes in a consistent manner with wallpaper, bric
 
 The image, here, is a wall with width 80 (uv-span of 8), height 20 (uv-span of 2), and depth 10 (uv-span of 1). Note that it is best to start with a square image for surface mapping and that relative dimensions are the same physically and in uv-space.
 
-A cow-barrier:
+A cow-barrier:  
 [ [[/images/cowwall.png|cowwall.png]] ](images/cowwall.png)  
 
 
+[`tube.py`](sips/tube.py)  
+Here, a uv-mapped tube - a hollow uv-mapped PatchMesh, shaped like cylinder, but hollow.  
+
+This is constructed from a four-patch mesh. You must specify the diameter and height, and the range of u values around the tube along with the range of v up the tube.  
+
+A cow straw.  
+[ [[/images/tube.png|tube.png]] ](images/tube.png)  
 
 
+A Sweep with Bezier Outline
+---
+[`cup.py`](sips/cup.py)  
+Here, we construct a Bezier surface that appears to be swept, when viewed from above. In the image below, the cup has 5 sides, each of which is shaped by a spline.  
 
+The approach is to, when seen from above, construct a single pie-slice of the cup. We accomplish this, here, with a Bezier-profiled prism, most of which is carved away by two cubes. Once the pie-wedge is constructed, we can place n (here, 5) of these about the y-axis, through rotation.  
+
+[Emily Krueger](https://csdoc.cs.williams.edu/ambrosia/index.php/Emily_Krueger) is probably using this to describe the shape of rocks on a jetty.  
+
+A rose cup.  
+[ [[/images/cup.png|cup.png]] ](images/cup.png)  
+
+
+Placing Stones Along a Path
+---
+[`stonePath.py`](sips/stonePath.py)  
+One example of placing objects: placing stones along a path.
+
+Segment of a stone path:  
+[ [[/images/stonepath.png|stonepath.png]] ](images/stonepath.png)  
+
+
+HeightFields
+---
+[`Coin.py`](sips/Coin.py)  
+Constructing a coin from Lincoln's image. This is a simple model making use of a 'HeightField'. The HeightField is a mesh that fits within the standard 100x100x100 box, constructed from an image. The dark parts of the image are at y=0, while the white pixels correspond to the highest points. The image can be smoothed and clipped to construct meshes of a wide variety of shapes and profiles.
+
+Original Image:  
+[ [[/images/lincoln.png|lincoln.png]] ](images/lincoln.png)  
+
+
+Complex Models
+---
+[`Lamp.py`](sips/Lamp.py)  
+Building a Tiffany-style lamp that casts a checkerboard pattern on the ceiling.
+
+[ [[/images/lincoln.png|lincoln.png]] ](images/lincoln.png)  
 
 
 
