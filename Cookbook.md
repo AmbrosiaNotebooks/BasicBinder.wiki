@@ -214,13 +214,16 @@ Constructing a coin from Lincoln's image. This is a simple model making use of a
 Original Image:  
 [ [[/images/lincoln.png|lincoln.png]] ](images/lincoln.png)  
 
+Resulting Image:  
+[ [[/images/coinf14.png|coinf14.png]] ](images/coinf14.png)  
+
 
 Complex Models
 ---
 [`Lamp.py`](sips/Lamp.py)  
 Building a Tiffany-style lamp that casts a checkerboard pattern on the ceiling.
 
-[ [[/images/lincoln.png|lincoln.png]] ](images/lincoln.png)  
+[ [[/images/lamp.png|lamp.png]] ](images/lamp.png)  
 
 
 
