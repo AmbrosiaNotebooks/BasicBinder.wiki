@@ -13,6 +13,111 @@ with a copyright statement.
 [ [[/images/princess.png|princess.png]] ](images/princess.png)  
 
 
+[`TinkerToy14.py`](sips/TinkerToy14.py)  
+This is our friend Mort. He's suffered some serious injury over the years. Here, for example, he has no head:
+
+[ [[/images/tinkertoy14.png|tinkertoy14.png]] ](images/tinkertoy14.png)  
+
+
+CSG Models
+---
+[`Rattle16.py`](sips/Rattle16.py)  
+A baby's rattle: a pair of cages with teapots inside (2016).
+
+[ [[/images/rattle.png|rattle.png]] ](images/rattle.png)  
+
+
+[`GoStoneF14.py`](sips/GoStoneF14.py)  
+A model constructed by the intersection of two spheres and a cylinder (2014).
+
+[ [[/images/gostonef14.png|gostonef14.png]] ](images/gostonef14.png)  
+
+
+[`Constant16.py`](sips/Constant16.py)  
+A window frame of constant diameter.
+
+[ [[/images/constant16.png|constant16.png]] ](images/constant16.png)  
+
+
+Meshes
+---
+[`box16.py`](sips/box16.py)  
+A simple cube constructed using a mesh. 
+
+The cube is constructed by specifying the polygon that represents the front face, and then using the front as the model for the other five, each added to a mesh. When the mesh encloses area, it becomes solid.
+
+We experimented with subtracting a sphere from the top, right, front corner. If you pull the front face slightly too forward (eg. translate(0,0,-60) ), the result is a collection of squares, not a solid.
+
+[ [[/images/box16.png|box16.png]] ](images/box16.png)  
+
+
+[`wowmirror16.py`](sips/wowmirror16.py)  
+A stage composed of three mirrors. When Mort looks into any pair of mirrors he sees a right image. When all three mirrors are used, any light ray emitted reflects directly back to the source (see [this](https://en.wikipedia.org/wiki/Corner_reflector) Wikipedia article).
+
+[ [[/images/wowmirror16.png|wowmirror16.png]] ](images/wowmirror16.png)  
+
+
+[`cubie16.py`](sips/cubie16.py)  
+A cube-mesh that is extruded.
+
+[ [[/images/cubie16.png|cubie16.png]] ](images/cubie16.png)  
+
+
+[`pot16.py`](sips/pot16.py)  
+A flower pot/mesh that is the result of a sweep.
+
+[ [[/images/pot16.png|pot16.png]] ](images/pot16.png)  
+
+
+Material Properties
+---
+[`chalk-color.py`](sips/chalk-color.py)  
+Colored chalk, spanning the hues.
+
+[ [[/images/chalk-color.png|chalk-color.png]] ](images/chalk-color.png)  
+
+
+[`chalk-diffuse.py`](sips/chalk-diffuse.py)  
+Blue chalk, with diffuse varying from 0.05 (left) to 1 (right).
+
+**Warning:** Diffuse level 0 is not working; use 0.05 
+
+[ [[/images/chalk-diffuse.png|chalk-diffuse.png]] ](images/chalk-diffuse.png)  
+
+
+[`chalk-reflection.py`](sips/chalk-reflection.py)  
+Blue chalk, with reflection varying from 0 (left) to 1 (right).
+
+[ [[/images/chalk-reflection.png|chalk-reflection.png]] ](images/chalk-reflection.png)  
+
+
+[`chalk-transparency.py`](sips/chalk-transparency.py)  
+Blue chalk, with transparency varying from 0 (left) to 1 (right).
+
+[ [[/images/chalk-transparency.png|chalk-transparency.png]] ](images/chalk-transparency.png)  
+
+
+[`balls-refraction.py`](sips/balls-refraction.py)  
+Transparent (level 0.5) blue spheres, with refraction varying from 1 (left) to 2.5 (right).
+
+[ [[/images/balls-refraction.png|balls-refraction.png]] ](images/balls-refraction.png)  
+
+
+[`chalk-specularity.py`](sips/chalk-specularity.py)  
+Reflective blue chalk, with specularity varying from 0 (left) to 1 (right).
+
+[ [[/images/chalk-specularity.png|chalk-specularity.png]] ](images/chalk-specularity.png)  
+
+
+
+
+
+
+
+
+
+# 2014 Models
+
 [`Snowman.py`](sips/Princess.py)  
 This was the culmination of our first experiment with modeling during the first week of class.
 
@@ -21,12 +126,6 @@ Things to note:
 * There is only one snowman head, but the carrot can be colored differently as you add multiple heads (see code).
 
 [ [[/images/snowman.png|snowman.png]] ](images/snowman.png)  
-
-
-[`TinkerToy14.py`](sips/TinkerToy14.py)  
-This is our friend Mort. He's suffered some serious injury over the years. Here, for example, he has no head:
-
-[ [[/images/tinkertoy14.png|tinkertoy14.png]] ](images/tinkertoy14.png)  
 
 
 Constrained Solid Geometry (CSG) Models
