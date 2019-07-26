@@ -140,7 +140,10 @@ The StereoCamera class extends a Camera to provide a biocular or *stereo* camera
     Set the separation of the camera pair to d units. 
     
 **.getSeparation()**  
-    Get the separation of the camera pair. [[ [[/images/anaglyph.png|anaglyph.png]] ](images/anaglyph.png)
+    Get the separation of the camera pair.  
+
+A StereoCamera anaglyph.  
+[ [[/images/anaglyph.png|anaglyph.png]] ](images/anaglyph.png)
     
 Lighting Classes
 ---
