@@ -30,7 +30,7 @@ Three instances of a Cube class are created. The first, `cube` object is a cube 
 
 Grouping Classes
 ---
-###The Group Class  
+### The Group Class  
 **Parent:** [[#The_Primitive_Class|Primitive]] **figureoutanchortag**  
 The Group class allows the Ambrosia modeler to combine objects into a single logical object. For example, a `person` might be composed of a head, a torso, two legs, and two arms. Once the group is constructed, it may be added to groups to help with the construction of hierarchical models.  
 
@@ -39,7 +39,7 @@ A reference to an object is added to the group. Zero or more messages arguments 
 
 Related classes are the [[#The Difference Class|Difference]] and [[#The Intersection Class|Intersection]] classes, below. 
 
-###The scene Object  
+### The scene Object  
 **Instance of:** [[#The_Group_Class|Group]]  
 The scene object is a predefined instance of the group class that contains a [[#The_bulb_Object|bulb]]. The scene object is also the subject of the [[#The_camera_Object|camera]] object. The definition of scene is:  
 
