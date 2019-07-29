@@ -402,59 +402,74 @@ Mesh Classes
 
 ### The Mesh Class
 **Parent:** [[#The_Primitive_Class|Primitive]]  
+The Mesh class allows the modeling of surfaces composed of triangles.  Each mesh is composed of four things:  
+    1. A vertex list.  Each element of the list is a unique 3D vertex.
+    2. A triangle list.  Each element is a triple of vertex list indices.  It describes the triangle.
+    3. A UV-vertex list.
+    4. A UV-triangle list.
 
-The Mesh class allows the modeling of surfaces composed of triangles.  Each mesh is composed of four things:
-# A vertex list.  Each element of the list is a unique 3D vertex.
-# A triangle list.  Each element is a triple of vertex list indices.  It describes the triangle.
-# A UV-vertex list.
-# A UV-triangle list.
+**.register(v)**  
+Takes a 3D-vertex, v, and adds it to the vertex list.  Returns the index of the vertex.
 
-; .register(v) : Takes a 3D-vertex, v, and adds it to the vertex list.  Returns the index of the vertex.
-; .addTri(t) : Takes a list of three 3D-vertices, registers each of the vertices, and adds the corresponding triangle to the triangle list.
-; .uvRegister(uvv) : Takes a 2D-vertex, uvv, and add it to the list of uv-vertices.  Returns the index of the vertex in the list.
-; .addUVTri(t,uv) : Takes a list of two triangles: a list (t) of three 3D-vertices and a list (uv) three 2D-vertices, registers each vertex, and adds the corresponding triangle to the triangle list, and uv-triangle to the uv-triangle list.
+**.addTri(t)**  
+Takes a list of three 3D-vertices, registers each of the vertices, and adds the corresponding triangle to the triangle list.
 
-=== The Bunny Class ===
+**.uvRegister(uvv)**  
+Takes a 2D-vertex, uvv, and add it to the list of uv-vertices.  Returns the index of the vertex in the list.
+
+**.addUVTri(t,uv)**  
+Takes a list of two triangles: a list (t) of three 3D-vertices and a list (uv) three 2D-vertices, registers each vertex, and adds the corresponding triangle to the triangle list, and uv-triangle to the uv-triangle list.
+
+### The Bunny Class  
 **Extension of:** [[#The_Mesh_Class|Mesh]]  
 
-The Bunny Class produces mesh models of the Stanford Bunny.  It has 69451 triangular faces.  It has four holes in the base.  The bunny is 100 units wide, 99.125 units tall, and 72.5 units deep.  It sits centered on the xz-plane.  You must include the definition of the Bunny class with the command:
- from ambrosia.zoo.bunny import Bunny
-Once the definition has been included, the modeler typically creates an instance of the class:
- hopper=Bunny()
+The Bunny Class produces mesh models of the Stanford Bunny.  It has 69451 triangular faces.  It has four holes in the base.  The bunny is 100 units wide, 99.125 units tall, and 72.5 units deep.  It sits centered on the xz-plane.  You must include the definition of the Bunny class with the command:  
+```python
+from ambrosia.zoo.bunny import Bunny
+```  
 
-[[Image:AmbrosiaBunny.jpg|none|thumb|150px|Ambrosia's Stanford Bunny]]
+Once the definition has been included, the modeler typically creates an instance of the class:  
+```python
+hopper=Bunny()
+```
+[[Image:AmbrosiaBunny.jpg|none|thumb|150px|Ambrosia's Stanford Bunny]] --> **DEAL WITH THIS LATER**
 
-=== The PatchMesh Class ===
+### The PatchMesh Class
 
-=== The Teapot Class ===
+### The Teapot Class  
 **Extension of:** [[#The_Mesh_Class|Mesh]]  
+The teapot is a PatchMesh that implements Newell's teapot.  The teapot is 100 units wide, 48.25 units tall, 61.3 units deep.  It sits centered, sitting on the xz-plane.  You must include the definition of the Teapot class with the command:  
+```python
+from ambrosia.zoo.teapot import Teapot
+```  
 
-The teapot is a PatchMesh that implements Newell's teapot.  The teapot is 100 units wide, 48.25 units tall, 61.3 units deep.  It sits centered, sitting on the xz-plane.  You must include the definition of the Teapot class with the command:
- from ambrosia.zoo.teapot import Teapot
-Once the definition has been included, the modeler typically creates an instance of the class:
- tp = Teapot()
+Once the definition has been included, the modeler typically creates an instance of the class:  
+```python
+tp = Teapot()
+```
+[[Image:AmbrosiaTeapot.jpg|none|thumb|150px]] **DEAL WITH THIS LATER**
 
-[[Image:AmbrosiaTeapot.jpg|none|thumb|150px]]
-
-== Constrained Solid Geometry Classes ==
-
-=== The Group Class ===
-
-=== The Intersection Class ===
+Constrained Solid Geometry Classes
+---
+### The Group Class  
+### The Intersection Class 
 **Parent:** [[#The_Primitive_Class|Primitive]]  
 
 The Intersection class allows the Ambrosia modeler to compute the intersections of a series of objects, producing a single logical object.  For example, an alien space ship might be the result of intersecting two spheres.  Once the intersection is constructed, it may be added to groups to help with the construction of hierarchical models.
 
-; .add(object...) : A reference to an object is added to the group. The final surface must be contained within each object that is added to the intersection.
+**.add(object...)**  
+A reference to an object is added to the group. The final surface must be contained within each object that is added to the intersection.
 
-=== The Difference Class ===
+### The Difference Class  
 **Parent:** [[#The_Primitive_Class|Primitive]]  
 
 The Difference class allows the Ambrosia modeler to compute the difference of objects, producing a single logical object.  For example, a `eye` might be composed of a eyeball, less a pupil.  Once the Difference is constructed, it may be added to groups to help with the construction of hierarchical models.
 
-; .add(object,message...) : A reference to an object is added to the group.  Zero or more messages that result in transformations, materials, or tags may be applied to this particular reference.  ''The first'' reference added is positive matter.  ''Successive'' references are used to annihilate, or scoop away from the matter.  The material associated with each surface is determined by the object that created that surface.
+**.add(object,message...)**  
+A reference to an object is added to the group.  Zero or more messages that result in transformations, materials, or tags may be applied to this particular reference.  ''The first'' reference added is positive matter.  ''Successive'' references are used to annihilate, or scoop away from the matter.  The material associated with each surface is determined by the object that created that surface.
 
-== Internal Classes ==
+Internal Classes
+---
 
 === The AmbrosiaObject Class ===
 **Root of all Ambrosia classes**  
