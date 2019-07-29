@@ -5,6 +5,15 @@ Modeling Classes
 **Ambrosia Modeling Classes** are central to the development of models in the [Ambrosia](https://csdoc.cs.williams.edu/ambrosia/index.php/Ambrosia).  
 [bunny](#The-bunny-Object) [Camera](#The-Camera-Class) [Cone](#The-Cone-Class) [Context](#The-Context-Class) [Cube](#The_Cube_Class) [CubicSurface](#The-CubicSurface-Class) [Cylinder](#The-Cylinder-Class) [Difference](#The-Difference-Class) [Environment](#The-Environment-Class) [Image](#The-Image-Class) [InfiniteCone](#The-InfiniteCone-Class) [InfiniteHyperboloid](#The-InfiniteHyperboloid-Class) [InfiniteParaboloid](#The-InfiniteParaboloid-Class) [InfiniteSaddle](#The-InfiniteSaddle-Class) [Intersection](#The-Intersection-Class) [Spindle](#The-Spindle-Class) [Lemniscate](#The-Lemniscate-Class) [Light](#The-Light-Class) [Material](#The-Material-Class) [AmbrosiaObject](#The-AmbrosiaObject-Class) [Mesh](#The-Mesh-Class) [PatchMesh](#The-PatchMesh-Class) [Piriform](#The-Piriform-Class) [Plane](#The-Plane-Class) [Primitive](#The-Primitive-Class) [Prism](#The-Prism-Class) [QuadricSurface](#The-QuadricSurface-Class) [QuarticSurface](#The-QuarticSurface-Class) [Reference](#The-Reference-Class) [scene](#The-scene-Object) [Sphere](#The-Sphere-Class) [SpotLight](#The-SpotLight-Class) [Superellipsoid](#The-Superellipsoid-Class) [StereoCamera](#The-StereoCamera-Class) [Surface](#The-Surface-Class) [teapot](#The-teapot-Object) [Torus](#The-Torus-Class) [TorusSurface](#The-TorusSurface-Class) [Transform](#The-Transform-Class) [Transformable](#The-Transformable-Class) [Union](#The-Union-Class)  
 
+```markdown
+**Contents**
+
+1. Overview
+2. Grouping Classes
+    2.1 
+
+```
+
 
 Overview
 ---
