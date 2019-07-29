@@ -2,9 +2,8 @@ Here, a description of how to make use of the Python language features of Ambros
 
 Modeling Classes
 ---
-
-[[Category:Ambrosia]] '''Ambrosia Modeling Classes''' are central to the development of models in the [[Ambrosia]] modeling environment.  
-[[#The_bunny_Object|bunny]] [[#The_Camera_Class|Camera]] [[#The_Cone_Class|Cone]] [[#The_Context_Class|Context]] [[#The_Cube_Class|Cube]] [[#The_CubicSurface_Class|CubicSurface]] [[#The_Cylinder_Class|Cylinder]] [[#The_Difference_Class|Difference]] [[#The_Environment_Class|Environment]] [[#The_Image_Class|Image]] [[#The_InfiniteCone_Class|InfiniteCone]] [[#The_InfiniteHyperboloid_Class|InfiniteHyperboloid]] [[#The_InfiniteParaboloid_Class|InfiniteParaboloid]] [[#The_InfiniteSaddle_Class|InfiniteSaddle]] [[#The_Intersection_Class|Intersection]] [[#The_Spindle_Class|Spindle]] [[#The_Lemniscate_Class|Lemniscate]] [[#The_Light_Class|Light]] [[#The_Material_Class|Material]] [[#The_AmbrosiaObject_Class|AmbrosiaObject]] [[#The_Mesh_Class|Mesh]] [[#The_PatchMesh_Class|PatchMesh]] [[#The_Piriform_Class|Piriform]] [[#The_Plane_Class|Plane]] [[#The_Primitive_Class|Primitive]] [[#The_Prism_Class|Prism]] [[#The_QuadricSurface_Class|QuadricSurface]] [[#The_QuarticSurface_Class|QuarticSurface]] [[#The_Reference_Class|Reference]] [[#The_scene_Object|scene]] [[#The_Sphere_Class|Sphere]] [[#The_SpotLight_Class|SpotLight]] [[#The_Superellipsoid_Class|Superellipsoid]] [[#The_StereoCamera_Class|StereoCamera]] [[#The_Surface_Class|Surface]] [[#The_teapot_Object|teapot]] [[#The_Torus_Class|Torus]] [[#The_TorusSurface_Class|TorusSurface]] [[#The_Transform_Class|Transform]] [[#The_Transformable_Class|Transformable]] [[#The_Union_Class|Union]] **FIX THIS LATER**
+**Ambrosia Modeling Classes** are central to the development of models in the [Ambrosia](https://csdoc.cs.williams.edu/ambrosia/index.php/Ambrosia).  
+[bunny](#The-bunny-Object) [Camera](#The-Camera-Class) [Cone](#The-Cone-Class) [Context](#The-Context-Class) [Cube](#The_Cube_Class) [CubicSurface](#The-CubicSurface-Class) [Cylinder](#The-Cylinder-Class) [Difference](#The-Difference-Class) [Environment](#The-Environment-Class) [Image](#The-Image-Class) [InfiniteCone](#The-InfiniteCone-Class) [InfiniteHyperboloid](#The-InfiniteHyperboloid-Class) [InfiniteParaboloid](#The-InfiniteParaboloid-Class) [InfiniteSaddle](#The-InfiniteSaddle-Class) [Intersection](#The-Intersection-Class) [Spindle](#The-Spindle-Class) [Lemniscate](#The-Lemniscate-Class) [Light](#The-Light-Class) [Material](#The-Material-Class) [AmbrosiaObject](#The-AmbrosiaObject-Class) [Mesh](#The-Mesh-Class) [PatchMesh](#The-PatchMesh-Class) [Piriform](#The-Piriform-Class) [Plane](#The-Plane-Class) [Primitive](#The-Primitive-Class) [Prism](#The-Prism-Class) [QuadricSurface](#The-QuadricSurface-Class) [QuarticSurface](#The-QuarticSurface-Class) [Reference](#The-Reference-Class) [scene](#The-scene-Object) [Sphere](#The-Sphere-Class) [SpotLight](#The-SpotLight-Class) [Superellipsoid](#The-Superellipsoid-Class) [StereoCamera](#The-StereoCamera-Class) [Surface](#The-Surface-Class) [teapot](#The-teapot-Object) [Torus](#The-Torus-Class) [TorusSurface](#The-TorusSurface-Class) [Transform](#The-Transform-Class) [Transformable](#The-Transformable-Class) [Union](#The-Union-Class)  
 
 
 Overview
@@ -35,11 +34,11 @@ The Group class allows the Ambrosia modeler to combine objects into a single log
 **.add(object,...)**  
 A reference to an object is added to the group. Zero or more messages arguments that result in transformations, materials, or tags may be applied to this particular reference.  
 
-Related classes are the [[#The Difference Class|Difference]] and [[#The Intersection Class|Intersection]] classes, below. 
+Related classes are the [Difference](#The-Difference-Class) and [Intersection](#The-Intersection-Class) classes, below. 
 
 ### The scene Object  
 **Instance of:** [Group](#The-Group-Class)  
-The scene object is a predefined instance of the group class that contains a [[#The_bulb_Object|bulb]]. The scene object is also the subject of the [[#The_camera_Object|camera]] object. The definition of scene is:  
+The scene object is a predefined instance of the group class that contains a [bulb](#The-bulb-Object). The scene object is also the subject of the [camera](#The-camera-Object) object. The definition of scene is:  
 
 ```python
 scene = Group() 
@@ -428,7 +427,7 @@ Once the definition has been included, the modeler typically creates an instance
 ```python
 hopper=Bunny()
 ```
-[[Image:AmbrosiaBunny.jpg|none|thumb|150px|Ambrosia's Stanford Bunny]] --> **DEAL WITH THIS LATER**
+<!-- [[Image:AmbrosiaBunny.jpg|none|thumb|150px|Ambrosia's Stanford Bunny]] --> 
 
 ### The PatchMesh Class
 
@@ -443,7 +442,7 @@ Once the definition has been included, the modeler typically creates an instance
 ```python
 tp = Teapot()
 ```
-[[Image:AmbrosiaTeapot.jpg|none|thumb|150px]] **DEAL WITH THIS LATER**
+<!-- [[Image:AmbrosiaTeapot.jpg|none|thumb|150px]] **DEAL WITH THIS LATER** -->
 
 Constrained Solid Geometry Classes
 ---
