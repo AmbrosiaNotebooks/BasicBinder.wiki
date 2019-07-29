@@ -470,96 +470,189 @@ A reference to an object is added to the group.  Zero or more messages that resu
 
 Internal Classes
 ---
-
-=== The AmbrosiaObject Class ===
+### The AmbrosiaObject Class  
 **Root of all Ambrosia classes**  
-
 This object is the root of all Ambrosia classes.  It provides some basic operations that are available to all derived classes:
 
-; .describe() : This method returns the list of attributes associated with the object.  Not for external use.
-; .description(s) : Sets the descriptive string of this object to s.
-; .attributes(l) : Explicitly sets the attribute list associated with this object to list l.  Not fo external use.
-; .attr(a,v) : Sets attribute a to have value v.
-; .getAttr(a) : Gets value associated with attribute a.
+**.describe()**  
+This method returns the list of attributes associated with the object.  Not for external use.
 
-===The Environment Class===
+**.description(s)**  
+Sets the descriptive string of this object to s.
+
+**.attributes(l)**  
+Explicitly sets the attribute list associated with this object to list l.  Not fo external use.
+
+**.attr(a,v)**  
+Sets attribute a to have value v.
+
+**.getAttr(a)**  
+Gets value associated with attribute a.
+
+### The Environment Class  
 **Parent:** [[#The_AmbrosiaObject_Class|AmbrosiaObject]]  
+The Environment class keeps track of the settings for the current environment.  There is one builtin instance of this class, **environment**.  The typical modeler does not need to create new instances of the Environment.  Currently, the Environment does not support any public messages.
 
-The Environment class keeps track of the settings for the current environment.  There is one builtin instance of this class, '''environment'''.  The typical modeler does not need to create new instances of the Environment.  Currently, the Environment does not support any public messages.
-
-=== The Transform Class ===
-
+### The Transform Class  
 **Parent:** [[#The_AmbrosiaObject_Class|AmbrosiaObject]]  
-
 The Transform class implements a 3D graphical transformation.
 
-; .mapPoint(p) : Maps a 3D point through the transformation.
-; .yzMirror() : Appends a mirror through the yz-plane to the transformation.
-; .xyMirror() : Appends a mirror through the xy-plane to the transformation.
-; .xzMirror() : Appends a mirror through the xz-plane to the transformation.
-; .xRot(angle) : Appends a rotation about the x-axis by angle (in degrees).
-; .yRot(angle) : Appends a rotation about the y-axis by angle (in degrees).
-; .zRot(angle) : Appends a rotation about the z-axis by angle (in degrees).
-; .scale(x,y,z) : Appends a scaling by factors x (along x axis); y, and z.
-; .translate(dx,dy,dz) : Appends a shift along the vector from the origin to dx, dy, and dz.
-; .prefixWith(xform) : Prepends this transformation with the transformation represented by xform.
-; .suffixWith(xform) : Appends this transformation with the transformation represented by xform.
-; .normalize() : Reduces the transform to canonical, normalized form.
-; .xform() : Returns matrix associated with this transform.
-; .getHistory() : Returns the sequence of operations necessary to generate this transformation.
+**.mapPoint(p)**  
+Maps a 3D point through the transformation.
 
-=== The Transformable Class ===
+**.yzMirror()**  
+Appends a mirror through the yz-plane to the transformation.
+
+**.xyMirror()**  
+Appends a mirror through the xy-plane to the transformation.
+
+**.xzMirror()**  
+Appends a mirror through the xz-plane to the transformation.
+
+**.xRot(angle)**  
+Appends a rotation about the x-axis by angle (in degrees).
+
+**.yRot(angle)**  
+Appends a rotation about the y-axis by angle (in degrees).
+
+**.zRot(angle)**  
+Appends a rotation about the z-axis by angle (in degrees).
+
+**.scale(x,y,z)**  
+Appends a scaling by factors x (along x axis); y, and z.
+
+**.translate(dx,dy,dz)**  
+Appends a shift along the vector from the origin to dx, dy, and dz.
+
+**.prefixWith(xform)**  
+Prepends this transformation with the transformation represented by xform.
+
+**.suffixWith(xform)**  
+Appends this transformation with the transformation represented by xform.
+
+**.normalize()**  
+Reduces the transform to canonical, normalized form.
+
+**.xform()**  
+Returns matrix associated with this transform.
+
+**.getHistory()**  
+Returns the sequence of operations necessary to generate this transformation.
+
+### The Transformable Class  
 **Parent:** [[#The_AmbrosiaObject_Class|AmbrosiaObject]]  
-
-Transformables correspond to objects that may be transformed through space.  These include models, lights, and cameras.
+Transformables correspond to objects that may be transformed through space.  These include models, lights, and cameras.  
 
 Transformables may also be tagged.  These tags provide a means of describing the purpose of the object.  Once constructed, Transformable objects may be selectively rendered based on their tags.
 
-; .getTags() : Gets list of tags associated with this object.
-; .tag(sym...) : Unions one or more tag symbols with the list of tags already used on this object.  If the object is already tagged with a particular tag, it will not be retagged.
-; .untag(sym...) : Removes each of the tags symbols specified from list of tags associated with this Transformable.
-; .hasTag(t) : Returns #t iff this Transformable has the tag t.
-; .getXForm() : Returns transform associated with this Transformable object.
-; .centroid(p) : Sets the center of mass for this object to be at point p.  Typically this is automatically set at object construction.
-; .getCentroid(p) : Returns the center of mass for this transformable object.
-; .yzMirror() : Mirrors Transformable through the yz-plane to the transformation.
-; .xyMirror() : Mirrors Transformable through the xy-plane to the transformation.
-; .xzMirror() : Mirrors Transformable through the xz-plane to the transformation.
-; .xRot(angle) : Rotates Transformable about the x-axis by angle (in degrees).
-; .yRot(angle) : Rotates Transformable about the y-axis by angle (in degrees).
-; .zRot(angle) : Rotates Transformable about the z-axis by angle (in degrees).
-; .scale(x,y,z) : Scales Transformable by factors x (along x axis); y, and z.
-; .translate(dx,dy,dz) : Shifts Transformable along the vector from the origin to dx, dy, and dz.
+**.getTags()**  
+Gets list of tags associated with this object.
 
-=== The Primitive Class ===
+**.tag(sym...)**  
+Unions one or more tag symbols with the list of tags already used on this object.  If the object is already tagged with a particular tag, it will not be retagged.
+
+**.untag(sym...)**  
+Removes each of the tags symbols specified from list of tags associated with this Transformable.
+
+**.hasTag(t)**  
+Returns #t iff this Transformable has the tag t.
+
+**.getXForm()**  
+Returns transform associated with this Transformable object.
+
+**.centroid(p)**  
+Sets the center of mass for this object to be at point p.  Typically this is automatically set at object construction.
+
+**.getCentroid(p)**  
+Returns the center of mass for this transformable object.
+
+**.yzMirror()**  
+Mirrors Transformable through the yz-plane to the transformation.
+
+**.xyMirror()**  
+Mirrors Transformable through the xy-plane to the transformation.
+
+**.xzMirror()**  
+Mirrors Transformable through the xz-plane to the transformation.
+
+**.xRot(angle)**  
+Rotates Transformable about the x-axis by angle (in degrees).
+
+**.yRot(angle)**  
+Rotates Transformable about the y-axis by angle (in degrees).
+
+**.zRot(angle)**  
+Rotates Transformable about the z-axis by angle (in degrees).
+
+**.scale(x,y,z)**  
+Scales Transformable by factors x (along x axis); y, and z.
+
+**.translate(dx,dy,dz)**  
+Shifts Transformable along the vector from the origin to dx, dy, and dz.
+
+### The Primitive Class  
 **Parent:** [[#The_Transformable_Class|Transformable]]  
-
 Primitive objects are Transformable objects to whom materials may be attached.  These objects are the basis for object that can be directly photographed using Cameras.
 
-; .material(m) : Sets the material associated with the object to m.
-; .getMaterial() : Gets the material associated with the object.
+**.material(m)**  
+Sets the material associated with the object to m.
 
-=== The Context Object ===
+**.getMaterial()**  
+Gets the material associated with the object.
+
+### The Context Object  
 **Parent:** [[#The_AmbrosiaObject_Class|AmbrosiaObject]]  
-
 Contexts maintain information about the current transformation, material, and tags during the process of an object traversal.  These structures are not generally useful to external classes.
 
-; .maxDepth(d) : Sets the maximum depth associated with this Context to d.
-; .getMaxDepth() : Gets the maximum depth associated with this Context.
-; .down() : Increases the stack depth associated with this Context.
-; .up() : Decreases the stack depth associated with this Context.
-; .top() : Peeks at the top transform on the transform stack.
-; .total() : Computes the product of all transforms on the transform stack.
-; .topMat() : Peeks at the top material on the material stack.
-; .mergeMaterials() : Merges all materials on the material stack.
-; .topTags() : Peeks at the top tag list on the tags stack.
-; .mergeTags() : Computes the union of all tag lists on the tag stack.
-; .pushTransform(t) : Pushes the Transform, t, onto the transform stack.
-; .popTransform() : Pops and returns a Transform from the transform stack.
-; .pushMaterial(m) : Pushes the Material, m, onto the material stack.
-; .popMaterial() : Pops and returns a Material from the material stack.
-; .pushTags(tl) : Pushes a tag list, tl, onto the tag stack.
-; .popTags(tl) : Pops a tag list from the tag stack.
-; .mapPoint(p) : Maps a point through the product of the transforms on the transform stack.
+**.maxDepth(d)**  
+Sets the maximum depth associated with this Context to d.
 
-=== The Reference Class ===
+**.getMaxDepth()**  
+Gets the maximum depth associated with this Context.
+
+**.down()**  
+Increases the stack depth associated with this Context.
+
+**.up()**  
+Decreases the stack depth associated with this Context.
+
+**.top()**  
+Peeks at the top transform on the transform stack.
+
+**.total()**  
+Computes the product of all transforms on the transform stack.
+
+**.topMat()**  
+Peeks at the top material on the material stack.
+
+**.mergeMaterials()**  
+Merges all materials on the material stack.
+
+**.topTags()**  
+Peeks at the top tag list on the tags stack.
+
+**.mergeTags()**  
+Computes the union of all tag lists on the tag stack.
+
+**.pushTransform(t)**  
+Pushes the Transform, t, onto the transform stack.
+
+**.popTransform()**  
+Pops and returns a Transform from the transform stack.
+
+**.pushMaterial(m)**  
+Pushes the Material, m, onto the material stack.
+
+**.popMaterial()**  
+Pops and returns a Material from the material stack.
+
+**.pushTags(tl)**  
+Pushes a tag list, tl, onto the tag stack.
+
+**.popTags(tl)**  
+Pops a tag list from the tag stack.
+
+**.mapPoint(p)**  
+Maps a point through the product of the transforms on the transform stack.
+
+### The Reference Class 
